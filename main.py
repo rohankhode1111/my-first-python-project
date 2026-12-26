@@ -1,4 +1,4 @@
 def greet(name):
-    return f"Hello {name}, welcome to our Python project!"
+    return f"Welcome to our GitHub project, {name}!"
 
 print(greet("Developer"))
